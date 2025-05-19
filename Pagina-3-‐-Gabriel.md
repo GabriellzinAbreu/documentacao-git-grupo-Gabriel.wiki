@@ -5,9 +5,14 @@ Como criar pull request:
 Como resolver o pull-request:
 
 - No GitHub, abra o pull request criado;
+
 Revise rápido as alterações;
+
 Clique em Merge Pull Request;
+
 Confirme o merge.
+
 em seguida as mudanças serão confirmadas.
+
 Porem, caso, as mudanças forem feitas no msm arquivo vai dar conflito, então caberia a vc 
 escolher uma das duas linhas em conflito e manter uma delas ou unifica-las em uma linha só.
