@@ -4,7 +4,7 @@ Como criar pull request:
 
 Como resolver o pull-request:
 
-No GitHub, abra o pull request criado;
+- No GitHub, abra o pull request criado;
 Revise rápido as alterações;
 Clique em Merge Pull Request;
 Confirme o merge.
